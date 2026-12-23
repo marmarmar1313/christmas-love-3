@@ -1,0 +1,16 @@
+CARA MENGATUR FOTO: cukup ganti nama file, lalu taruh di folder ini.
+
+hero.jpg    -> foto besar di bagian atas (paling bagus foto tegak)
+foto-1.jpg  -> kotak FOTO 01
+foto-2.jpg  -> kotak FOTO 02
+foto-3.jpg  -> kotak FOTO 03
+foto-4.jpg  -> kotak FOTO 04
+foto-5.jpg  -> kotak FOTO 05
+foto-6.jpg  -> kotak FOTO 06
+foto-7.jpg  -> kotak FOTO 07
+foto-8.jpg  -> kotak FOTO 08
+
+- Nama harus huruf kecil persis seperti di atas.
+- Boleh .jpg .jpeg .png .webp. Format .HEIC (iPhone) harus diubah ke JPG dulu.
+- Jangan sampai jadi "hero.jpg.jpg".
+- Mau menukar posisi? Tukar saja nama filenya.
